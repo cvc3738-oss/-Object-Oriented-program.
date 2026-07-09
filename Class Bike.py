@@ -1,5 +1,5 @@
 class Bike:
-    def __init__(self, description, cost, sale_price, condition):
+    def __init__(self, description, cost, sale_price, condition):    # Creating the Attributes
         self.description = description
         self.cost = cost
         self.sale_price = sale_price
@@ -12,7 +12,7 @@ class Bike:
         else:
             self.sold = sale_price
 
-    def sell(self):
+    def sell(self):                                                # Creating the 2 methods : update_sale_price and sell
         self.sold = True
 # Creating an object from the class
 bike1 = Bike('Univega Alpina, orange', cost=100, sale_price=500, condition=0.5)
