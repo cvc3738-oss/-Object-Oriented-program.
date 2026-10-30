@@ -10,7 +10,7 @@ class Bike:
         if self.sold:
             print('Action not allowed, Bike has already been sold')
         else:
-            self.sold = sale_price
+            self.sale_price = sale_price
 
     def sell(self):                                                # Creating the 2 methods : update_sale_price and sell
         self.sold = True
